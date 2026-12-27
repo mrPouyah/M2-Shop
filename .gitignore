@@ -1,0 +1,21 @@
+# Only publish the storefront and its build files.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/style.css
+!/catalog.js
+!/shop.js
+!/dust.js
+!/welcome.js
+!/bundle.cjs
+!/m2hero.jpg
+!/menswear.jpg
+!/mensalt.jpg
+!/Nastaliq.ttf
+!/Vazirmatn.ttf
+!/Nastaliq-OFL.txt
+!/Vazirmatn-OFL.txt
+!/select.mp3
+!/symphony.mp3

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M2 Shop | پوشاک مردانه</title>
+<link rel="stylesheet" href="style.css">
+<body class="opening">
+<section id="welcome" aria-label="خوش آمدید">
+<canvas id="silk" aria-hidden="true"></canvas>
+<button class="sound" aria-label="صدا"></button>
+<div class="entrance">
+<div class="edition">MENSWEAR</div>
+<div class="signature" dir="ltr">M2</div>
+<div class="wordmark">SHOP</div>
+<p>به ام‌تو شاپ خوش آمدید</p>
+<button id="enter">ورود به فروشگاه <span>←</span></button>
+</div>
+</section>
+<audio id="score" loop preload="auto" src="symphony.mp3"></audio>
+<audio id="tickSound" preload="auto" src="select.mp3"></audio>
+<header>
+<nav><button onclick="categories()">دسته‌بندی‌ها ⌄</button><a href="#shop" onclick="filterBy()">تازه‌ها</a><button onclick="editorial()">پیشنهاد استایلیست</button></nav>
+<button class="menu" aria-label="دسته‌بندی‌ها" onclick="categories()" data-icon="menu"></button>
+<a class="brand" href="#" aria-label="فروشگاه ام‌تو"><strong>M2</strong> SHOP</a>
+<div class="tools"><button class="sound" aria-label="صدا"></button>
+<button aria-label="جست‌وجو" onclick="searchShop()" data-icon="search"></button>
+<button aria-label="علاقه‌مندی‌ها" onclick="wishlist()" data-icon="heart"></button>
+<button aria-label="سبد خرید" onclick="showBag()"><span data-icon="bag"></span> <span id="count">(۰)</span></button>
+</div></header>
+<main>
+<nav id="outfits" aria-label="دسته‌بندی پوشاک"></nav>
+<section class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="copy glass">
+<div class="byline"><b>M2</b><div><strong dir="ltr">M2 SHOP</strong><small>پوشاک مردانه • منتخب هفته</small></div></div>
+<h1>استایل <i>شهری</i></h1>
+<p>کاپشن چرم، تی‌شرت مشکی و آخرین نور روز.<br>انتخاب ما برای یک عصر پاییزی در شهر.</p>
+<a class="cta" href="#shop" onclick="filterBy()">دیدن مجموعه <span>←</span></a>
+</div>
+<button class="look glass" onclick="detail(0,0)"><b>+</b><span id="featuredTag"></span></button>
+<button id="motion" aria-label="توقف ذرات طلایی">Ⅱ</button>
+</section>
+<section id="shop">
+<div class="heading"><h2>پست‌های تازه</h2><button id="resetFeed" hidden onclick="filterBy()">نمایش همه ←</button></div>
+
+<div id="products"></div>
+</section>
+</main>
+<footer><a class="brand" href="#"><strong>M2</strong> SHOP</a><span>نسخهٔ نمایشی · قیمت‌ها به تومان</span><a href="#">بازگشت به بالا ↑</a></footer>
+<dialog aria-labelledby="title"><div class="bar"><h2 id="title"></h2><button aria-label="بستن" onclick="panel.close()">×</button></div><div id="body"></div></dialog>
+<script src="catalog.js"></script>
+<script src="shop.js"></script>
+<script src="dust.js"></script>
+<script src="welcome.js"></script></body></html>
+
+
+
